@@ -1,0 +1,37 @@
+[
+  {
+    "package": "g3experiments",
+    "url": "https://github.com/gadget-framework/g3experiments"
+  },
+  {
+    "package": "gadget2",
+    "url": "https://github.com/gadget-framework/gadget2",
+    "branch": "*release"
+  },
+  {
+    "package": "gadget2to3",
+    "url": "https://github.com/gadget-framework/gadget2to3"
+  },
+  {
+    "package": "gadget3",
+    "url": "https://github.com/gadget-framework/gadget3",
+    "branch": "*release"
+  },
+  {
+    "package": "gadgetplots",
+    "url": "https://github.com/gadget-framework/gadgetplots"
+  },
+  {
+    "package": "gadgetutils",
+    "url": "https://github.com/gadget-framework/gadgetutils"
+  },
+  {
+    "package": "mfdb",
+    "url": "https://github.com/gadget-framework/mfdb",
+    "branch": "*release"
+  },
+  {
+    "package": "Rgadget",
+    "url": "https://github.com/gadget-framework/rgadget"
+  }
+]
